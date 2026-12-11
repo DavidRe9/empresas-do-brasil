@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://davidre9.github.io/empresas-do-brasil/sitemap.xml
